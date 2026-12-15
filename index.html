@@ -3,661 +3,907 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pranav Prasad — Electrician &amp; MEP Designer</title>
+  <title>PRANAV PP — Video Editor &amp; Visual Storyteller</title>
   <meta
     name="description"
-    content="Portfolio of Pranav Prasad — Electrician and MEP Designer in Al Ain, UAE specializing in electrical installations, 2D/3D AutoCAD &amp; Revit MEP modeling, HVAC/plumbing support, and preventive maintenance."
+    content="Portfolio of PRANAV PP — Video Editor, Visual Storyteller, and Creative Designer crafting cinematic edits, commercials, social media reels, motion graphics, and colour-graded stories."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Reusable SVG 8-petal flower symbol -->
-  <svg class="svg-defs" aria-hidden="true" width="0" height="0">
-    <defs>
-      <g id="flower-petal-shape">
-        <ellipse cx="50" cy="20" rx="11" ry="18" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(45 50 50)" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(90 50 50)" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(135 50 50)" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(180 50 50)" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(225 50 50)" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(270 50 50)" />
-        <ellipse cx="50" cy="20" rx="11" ry="18" transform="rotate(315 50 50)" />
-        <circle cx="50" cy="50" r="10" />
-      </g>
-    </defs>
-  </svg>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- 1. HERO SECTION -->
-  <header class="hero" id="top">
-    <div class="hero-backdrop" aria-hidden="true"></div>
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">PRANAV PP</span>
+        <span class="brand-fps">24 FPS</span>
+      </a>
 
-    <nav class="top-nav container" aria-label="Primary navigation">
-      <a href="#top" class="brand-mark">PRANAV PRASAD</a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
 
-      <div class="nav-meta-group">
-        <div class="nav-meta-col">
-          <span class="meta-label">Location</span>
-          <span class="meta-value">Town Center, Al Ain, UAE</span>
-        </div>
-        <div class="nav-meta-col">
-          <span class="meta-label">Navigation</span>
-          <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
-          </div>
-        </div>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about">About</a>
+        <a href="#learned">Skills</a>
+        <a href="#tools">Tools</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="nav-cta">Contact Me</a>
       </div>
     </nav>
-
-    <div class="hero-stage container">
-      <p class="hero-kicker">ELECTRICIAN / MEP DESIGNER</p>
-
-      <div class="hero-composition">
-        <h1 class="hero-display" aria-label="Engineered for Precision Execution">
-          <span class="display-line">ENGINEERED FOR</span>
-          <span class="display-line">PRECISION</span>
-          <span class="display-line">EXECUTION.</span>
-        </h1>
-
-        <svg class="flower flower-orange hero-flower-tr" viewBox="0 0 100 100" aria-hidden="true">
-          <use href="#flower-petal-shape" />
-        </svg>
-        <svg class="flower flower-lime hero-flower-bl" viewBox="0 0 100 100" aria-hidden="true">
-          <use href="#flower-petal-shape" />
-        </svg>
-      </div>
-
-      <p class="hero-subheadline">
-        Turning Blueprints into Powered<br />Reality Across Building Systems.
-      </p>
-
-      <div class="hero-bottom-meta">
-        <span>NCVT &amp; NSOF Certified Electrician<br />MEP Design (2D &amp; 3D) &bull; AutoCAD &amp; Revit MEP</span>
-        <span class="hero-bottom-right">
-          <a href="mailto:pa0282401@gmail.com">pa0282401@gmail.com</a><br />
-          <a href="tel:+971554262307">+971 554262307</a>
-        </span>
-      </div>
-    </div>
   </header>
 
-  <!-- 2. SCROLLING MARQUEE BAR -->
-  <div class="marquee-bar" aria-label="Core disciplines">
-    <div class="marquee-track">
-      <div class="marquee-group">
-        <span>Electrical Installations</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-        <span>MEP Design (2D &amp; 3D)</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-        <span>AutoCAD Drafting</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-        <span>Revit MEP Modeling</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-        <span>HVAC &amp; Plumbing Support</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-        <span>Preventive Maintenance</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-        <span>Safety &amp; Compliance</span>
-        <span class="marquee-dot" aria-hidden="true">&#10022;</span>
-      </div>
-      <div class="marquee-group" aria-hidden="true">
-        <span>Electrical Installations</span>
-        <span class="marquee-dot">&#10022;</span>
-        <span>MEP Design (2D &amp; 3D)</span>
-        <span class="marquee-dot">&#10022;</span>
-        <span>AutoCAD Drafting</span>
-        <span class="marquee-dot">&#10022;</span>
-        <span>Revit MEP Modeling</span>
-        <span class="marquee-dot">&#10022;</span>
-        <span>HVAC &amp; Plumbing Support</span>
-        <span class="marquee-dot">&#10022;</span>
-        <span>Preventive Maintenance</span>
-        <span class="marquee-dot">&#10022;</span>
-        <span>Safety &amp; Compliance</span>
-        <span class="marquee-dot">&#10022;</span>
-      </div>
-    </div>
-  </div>
-
   <main>
-    <!-- 3. ABOUT & ASYMMETRIC EDITORIAL COLLAGE -->
-    <section class="section-about container reveal" id="about">
-      <div class="collage-stage">
-        <div class="collage-header">
-          <span class="eyebrow">About Me</span>
-          <h2 class="collage-title">
-            CULTIVATING<br />PRECISION IN<br />MEP SYSTEMS
-          </h2>
-          <svg class="flower flower-orange collage-flower-tr" viewBox="0 0 100 100" aria-hidden="true">
-            <use href="#flower-petal-shape" />
-          </svg>
-          <svg class="flower flower-purple collage-flower-bl" viewBox="0 0 100 100" aria-hidden="true">
-            <use href="#flower-petal-shape" />
-          </svg>
+    <!-- 01. HERO SECTION – INTRODUCTION -->
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-purple" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-hud">
+          <span class="hud-pill"><span class="rec-dot" aria-hidden="true"></span> STUDIO TIMELINE</span>
+          <span class="hud-code" id="live-timecode">00:00:24:12 &bull; 4K DCI</span>
         </div>
 
-        <figure class="collage-photo collage-photo-1">
-          <img
-            src="assets/editorial-electrical.jpg"
-            alt="Industrial electrical switchgear and copper busbar installation"
-            loading="lazy"
-          />
-        </figure>
+        <p class="hero-name">PRANAV PP</p>
+        <p class="hero-role">VIDEO EDITOR &nbsp;|&nbsp; VISUAL STORYTELLER &nbsp;|&nbsp; CREATIVE DESIGNER</p>
 
-        <figure class="collage-photo collage-photo-2">
-          <img
-            src="assets/editorial-cad-mep.jpg"
-            alt="2D AutoCAD floor plan and 3D Revit MEP isometric model workstation"
-            loading="lazy"
-          />
-        </figure>
+        <h1 class="hero-headline">
+          Transforming Ideas into <span class="text-gradient">Visual Stories.</span>
+        </h1>
 
-        <figure class="collage-photo collage-photo-3">
-          <img
-            src="assets/editorial-inspection.jpg"
-            alt="Digital multimeter, insulated electrical tools, and MEP drawings"
-            loading="lazy"
-          />
-        </figure>
-
-        <figure class="collage-photo collage-photo-4">
-          <img
-            src="assets/editorial-hvac-site.jpg"
-            alt="Commercial hotel HVAC and mechanical piping plant room"
-            loading="lazy"
-          />
-        </figure>
-      </div>
-
-      <div class="about-summary-block">
-        <p class="about-summary-text">
-          Dedicated and technically skilled Electrician and MEP Designer with proven experience in
-          electrical systems, mechanical and plumbing services, and building services coordination.
-          Adept at executing electrical installations, supporting HVAC and plumbing systems, and
-          using design tools like AutoCAD and Revit MEP. Known for strong work ethics, safety-first
-          mindset, and collaborative approach in dynamic environments. Passionate about delivering
-          high-quality, efficient, and sustainable MEP solutions.
+        <p class="hero-description">
+          I am a passionate and creative video editor who loves transforming raw footage into
+          meaningful, engaging, and cinematic visual experiences. I focus on storytelling,
+          creativity, smooth transitions, colour grading, and professional editing techniques.
         </p>
-      </div>
-    </section>
 
-    <!-- 4. CORE CAPABILITIES / SKILLS NUMBERED LIST -->
-    <section class="section-skills container reveal" id="skills">
-      <div class="skills-header">
-        <span class="pill-tag">Skills</span>
-        <svg class="flower flower-blue skills-flower" viewBox="0 0 100 100" aria-hidden="true">
-          <use href="#flower-petal-shape" />
-        </svg>
-      </div>
-
-      <div class="skills-list" role="region" aria-label="Technical skills">
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="true"
-            aria-controls="skill-panel-1"
-          >
-            <span class="skill-name">ELECTRICAL INSTALLATIONS &amp; MAINTENANCE</span>
-            <span class="skill-number">1</span>
-          </button>
-          <div class="skill-panel is-open" id="skill-panel-1">
-            <p>
-              Electrical wiring, installation, and ongoing maintenance across commercial and
-              hospitality building infrastructure.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-2"
-          >
-            <span class="skill-name">MEP DESIGN (2D &amp; 3D)</span>
-            <span class="skill-number">2</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-2" hidden>
-            <p>
-              Professional Diploma training in coordinated 2D and 3D Mechanical, Electrical, and
-              Plumbing building services design.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-3"
-          >
-            <span class="skill-name">AUTOCAD DRAFTING</span>
-            <span class="skill-number">3</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-3" hidden>
-            <p>
-              Accurate 2D electrical and MEP technical schematics, floor layouts, and coordination
-              drawings in AutoCAD.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-4"
-          >
-            <span class="skill-name">REVIT MEP MODELING</span>
-            <span class="skill-number">4</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-4" hidden>
-            <p>
-              3D BIM modeling and multi-discipline MEP routing coordination using Autodesk Revit
-              MEP.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-5"
-          >
-            <span class="skill-name">HVAC &amp; PLUMBING SUPPORT</span>
-            <span class="skill-number">5</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-5" hidden>
-            <p>
-              Hands-on support for plumbing and HVAC systems within MEP project scope and hotel
-              facility operations.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-6"
-          >
-            <span class="skill-name">PREVENTIVE MAINTENANCE</span>
-            <span class="skill-number">6</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-6" hidden>
-            <p>
-              Scheduled preventive inspections and servicing to keep electrical and MEP systems
-              running reliably.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-7"
-          >
-            <span class="skill-name">SYSTEM TROUBLESHOOTING</span>
-            <span class="skill-number">7</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-7" hidden>
-            <p>
-              Daily diagnostics and prompt electrical fault resolution to minimize downtime.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-8"
-          >
-            <span class="skill-name">SAFETY &amp; COMPLIANCE</span>
-            <span class="skill-number">8</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-8" hidden>
-            <p>
-              Safety-first execution across all operations with accurate compliance documentation.
-            </p>
-          </div>
-        </article>
-
-        <article class="skill-item">
-          <button
-            class="skill-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="skill-panel-9"
-          >
-            <span class="skill-name">SITE COORDINATION &amp; REPORTING</span>
-            <span class="skill-number">9</span>
-          </button>
-          <div class="skill-panel" id="skill-panel-9" hidden>
-            <p>
-              Building services coordination, client communication, and collaboration with facility
-              management teams.
-            </p>
-          </div>
-        </article>
-      </div>
-
-      <div class="skills-actions">
-        <a href="#contact" class="btn-dark-pill">Contact For Projects &rarr;</a>
-        <button type="button" class="btn-outline-pill" id="print-cv-btn">Print / Save CV</button>
-      </div>
-    </section>
-
-    <!-- 5. SPLIT EDITORIAL DETAILS ("ELECTRICIAN / DETAILS") -->
-    <section class="section-details container reveal" id="experience">
-      <div class="details-visual-row">
-        <figure class="details-photo-left">
-          <img
-            src="assets/pranav-portrait.jpg"
-            alt="Pranav Prasad headshot"
-            class="details-portrait"
-            width="378"
-            height="496"
-            loading="lazy"
-          />
-          <svg class="flower flower-orange details-flower-orange" viewBox="0 0 100 100" aria-hidden="true">
-            <use href="#flower-petal-shape" />
-          </svg>
-        </figure>
-
-        <figure class="details-photo-right">
-          <img
-            src="assets/editorial-cad-mep.jpg"
-            alt="2D and 3D MEP engineering workstation"
-            loading="lazy"
-          />
-        </figure>
-      </div>
-
-      <div class="details-heading-block">
-        <span class="eyebrow">Work &amp; Education</span>
-        <h2 class="details-title-black">ELECTRICIAN</h2>
-        <div class="details-title-green-wrap">
-          <span class="details-title-green-anchor">
-            <svg class="flower flower-pink details-flower-pink" viewBox="0 0 100 100" aria-hidden="true">
-              <use href="#flower-petal-shape" />
-            </svg>
-            <span class="details-title-green">DETAILS</span>
-          </span>
-        </div>
-      </div>
-
-      <div class="details-columns">
-        <div class="details-col">
-          <h3 class="col-heading">Work Experience</h3>
-          <div class="experience-card">
-            <div class="exp-header">
-              <h4>Electrician / MEP Technician</h4>
-              <span class="exp-dates">May 2023 &ndash; February 2024</span>
-            </div>
-            <p class="exp-company">Sopanam Heritage &ndash; Guruvayur, Kerala, India</p>
-            <ul class="exp-list">
-              <li>
-                Executed electrical wiring, installation, and preventive maintenance across hotel
-                infrastructure.
-              </li>
-              <li>
-                Provided support for plumbing and HVAC systems within MEP scope.
-              </li>
-              <li>
-                Conducted daily inspections and resolved electrical faults promptly.
-              </li>
-              <li>
-                Maintained safety compliance in all operations and ensured documentation.
-              </li>
-              <li>
-                Contributed to smooth hotel operation by collaborating with facility management team.
-              </li>
-              <li>
-                Built strong relationships with clients and team members, enhancing project trust
-                and continuity.
-              </li>
-            </ul>
-          </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
         </div>
 
-        <div class="details-col">
-          <h3 class="col-heading">Education &amp; Certifications</h3>
-          <div class="edu-stack">
-            <div class="edu-item">
-              <span class="edu-year">2020 &ndash; 2022</span>
-              <h4>Electrician Certificate (NCVT)</h4>
-              <p>GOVT ITI &ndash; Edappal, Kerala, India</p>
-            </div>
-            <div class="edu-item">
-              <span class="edu-year">2022 &ndash; 2023</span>
-              <h4>Professional Diploma in MEP Design (2D &amp; 3D)</h4>
-              <p>CAAD Center &ndash; Thrissur, Kerala</p>
-            </div>
-            <div class="cert-box">
-              <span class="cert-label">Additional Certifications</span>
-              <ul class="cert-list">
-                <li>Certified Electrician &ndash; NSOF</li>
-                <li>Professional in MEP Design &ndash; CAAD Center</li>
-              </ul>
-            </div>
-            <div class="cert-box">
-              <span class="cert-label">Languages</span>
-              <p class="lang-inline">Malayalam &bull; English &bull; Hindi</p>
-            </div>
+        <!-- Subtle timeline ruler accent -->
+        <div class="timeline-ruler" aria-hidden="true">
+          <div class="ruler-track">
+            <span class="clip clip-blue">V1 &bull; A-ROLL CUT</span>
+            <span class="clip clip-purple">V2 &bull; MOTION GFX</span>
+            <span class="clip clip-slate">ADJ &bull; FILM LUT + GRADE</span>
+            <span class="clip clip-cyan">A1 &bull; SOUND DESIGN &amp; SFX</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. TILTED CREDENTIALS & FIELD HIGHLIGHTS -->
-    <section class="section-insights container reveal" id="credentials">
-      <div class="insights-header-grid">
-        <div class="insights-eyebrow-col">
-          <span class="eyebrow">Highlights</span>
-          <svg class="flower flower-chartreuse insights-flower-left" viewBox="0 0 100 100" aria-hidden="true">
-            <use href="#flower-petal-shape" />
-          </svg>
+    <!-- 02. ABOUT ME -->
+    <section class="section container reveal" id="about">
+      <div class="section-head">
+        <span class="section-index">02 // ABOUT ME</span>
+        <h2 class="section-title">Crafting Emotion, Rhythm &amp; Visual Flow</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-portrait-card">
+          <div class="portrait-frame">
+            <img
+              src="assets/pranav-portrait.jpg"
+              alt="Pranav PP — Video Editor and Visual Storyteller"
+              width="378"
+              height="496"
+            />
+          </div>
+          <div class="portrait-caption">
+            <span class="caption-name">PRANAV PP</span>
+            <span class="caption-meta">Video Editor &bull; Visual Storyteller</span>
+          </div>
         </div>
-        <div class="insights-title-col">
-          <h2 class="insights-title">LATEST CREDENTIALS<br />FROM THE FIELD</h2>
-          <p class="insights-subtitle">
-            Combining NCVT-certified field electrical expertise with CAAD Center 2D/3D MEP
-            modeling for reliable building infrastructure.
+
+        <div class="about-content">
+          <p class="about-lead">
+            I am an enthusiastic video editor driven by a deep passion for visual storytelling and
+            creative content production—turning raw, unscripted clips into cohesive narratives that
+            hold attention from the very first frame.
           </p>
+
+          <p class="about-body">
+            My creative background started with an obsession for how pacing, framing, music, and
+            colour shape the way audiences feel. Drawn to video editing as the true heartbeat of
+            filmmaking, I immersed myself in a hands-on learning journey—mastering timeline
+            discipline, rhythm-driven cuts, motion graphics, and cinematic colour grading.
+          </p>
+
+          <p class="about-body">
+            Every edit begins with story first: finding the emotional arc, building seamless visual
+            flow, and layering atmospheric sound design. Dedicated to sharpening my craft every
+            single day, my goal is to produce professional-quality videos that elevate brands,
+            creators, and storytellers.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-chip">Creative Background &amp; Passion</div>
+            <div class="pillar-chip">Story-First Editing Approach</div>
+            <div class="pillar-chip">Continuous Skill Mastery</div>
+            <div class="pillar-chip">Cinema-Grade Output Goal</div>
+          </div>
         </div>
-      </div>
-
-      <div class="tilted-cards-stage">
-        <article class="tilted-card tilted-card-1">
-          <div class="card-media">
-            <img
-              src="assets/editorial-hvac-site.jpg"
-              alt="Hotel HVAC and MEP facility systems"
-              loading="lazy"
-            />
-            <span class="card-badge">2023 &ndash; 2024</span>
-          </div>
-          <div class="card-caption">
-            <h3>Sopanam Heritage &mdash; MEP Ops</h3>
-            <p>
-              Hotel electrical wiring, daily fault inspections, HVAC/plumbing support, and safety
-              documentation.
-            </p>
-          </div>
-        </article>
-
-        <article class="tilted-card tilted-card-2">
-          <div class="card-media">
-            <img
-              src="assets/editorial-cad-mep.jpg"
-              alt="AutoCAD and Revit 3D MEP modeling"
-              loading="lazy"
-            />
-          </div>
-          <div class="card-caption">
-            <h3>CAAD Center &mdash; 2D &amp; 3D MEP</h3>
-            <p>
-              Professional Diploma in MEP Design (2022 &ndash; 2023) using AutoCAD &amp; Revit MEP.
-            </p>
-          </div>
-        </article>
-
-        <article class="tilted-card tilted-card-3">
-          <div class="card-media">
-            <img
-              src="assets/editorial-inspection.jpg"
-              alt="Electrical testing and safety compliance tools"
-              loading="lazy"
-            />
-          </div>
-          <div class="card-caption">
-            <h3>GOVT ITI &amp; NSOF Certified</h3>
-            <p>
-              NCVT Electrician Certificate (2020 &ndash; 2022) &amp; Certified Electrician &ndash; NSOF.
-            </p>
-          </div>
-        </article>
-
-        <svg class="flower flower-orange insights-flower-bottom" viewBox="0 0 100 100" aria-hidden="true">
-          <use href="#flower-petal-shape" />
-        </svg>
       </div>
     </section>
 
-    <!-- 7. DARK FEATURE BANNER & CONTACT FOOTER -->
-    <section class="section-dark-cta" id="contact">
-      <div class="container">
-        <div class="cta-headline-wrap">
-          <svg class="flower flower-pink cta-flower-tl" viewBox="0 0 100 100" aria-hidden="true">
-            <use href="#flower-petal-shape" />
-          </svg>
+    <!-- 03. WHAT I HAVE LEARNED -->
+    <section class="section container reveal" id="learned">
+      <div class="section-head">
+        <span class="section-index">03 // WHAT I HAVE LEARNED</span>
+        <h2 class="section-title">Editing Craft &amp; Creative Capabilities</h2>
+      </div>
 
-          <h2 class="cta-display">
-            <span>POWERING</span>
-            <span class="inline-avatar" aria-hidden="true">
-              <img src="assets/pranav-portrait.jpg" alt="" width="378" height="496" loading="lazy" />
-            </span>
-            <span>CLARITY</span>
-            <span class="cta-line-break">FROM COMPLEXITY.</span>
+      <div class="learned-grid">
+        <article class="learned-card">
+          <div class="learned-card-head">
+            <span class="learned-num">01</span>
+            <h3>Video Editing Fundamentals</h3>
+          </div>
+          <ul class="learned-list">
+            <li>Video Editing Basics</li>
+            <li>Timeline Management</li>
+            <li>Cutting and Trimming</li>
+            <li>Sequence Editing</li>
+            <li>Storytelling Techniques</li>
+            <li>Video Composition</li>
+            <li>Audio and Video Synchronization</li>
+          </ul>
+        </article>
+
+        <article class="learned-card">
+          <div class="learned-card-head">
+            <span class="learned-num">02</span>
+            <h3>Advanced Editing Skills</h3>
+          </div>
+          <ul class="learned-list">
+            <li>Cinematic Video Editing</li>
+            <li>Smooth Transitions</li>
+            <li>Speed Ramping</li>
+            <li>Slow Motion Effects</li>
+            <li>Motion Graphics</li>
+            <li>Keyframe Animation</li>
+            <li>Masking Techniques</li>
+            <li>Green Screen Editing</li>
+            <li>Visual Effects (VFX)</li>
+          </ul>
+        </article>
+
+        <article class="learned-card">
+          <div class="learned-card-head">
+            <span class="learned-num">03</span>
+            <h3>Colour &amp; Audio</h3>
+          </div>
+          <ul class="learned-list">
+            <li>Colour Correction</li>
+            <li>Professional Colour Grading</li>
+            <li>Cinematic Colour Looks</li>
+            <li>Audio Editing</li>
+            <li>Sound Design</li>
+            <li>Background Music Synchronization</li>
+            <li>Sound Effects</li>
+          </ul>
+        </article>
+
+        <article class="learned-card">
+          <div class="learned-card-head">
+            <span class="learned-num">04</span>
+            <h3>Creative Content</h3>
+          </div>
+          <ul class="learned-list">
+            <li>Social Media Reels</li>
+            <li>YouTube Videos</li>
+            <li>Promotional Videos</li>
+            <li>Brand Advertisements</li>
+            <li>Cinematic Trailers</li>
+            <li>Short Films</li>
+            <li>Event Highlights</li>
+            <li>Commercial Videos</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04. SOFTWARE & TOOLS -->
+    <section class="section container reveal" id="tools">
+      <div class="section-head">
+        <span class="section-index">04 // SOFTWARE &amp; TOOLS</span>
+        <h2 class="section-title">Industry Tools &amp; Studio Stack</h2>
+      </div>
+
+      <div class="tools-grid">
+        <article class="tool-card">
+          <div class="tool-top">
+            <div class="tool-badge badge-pr" aria-hidden="true">Pr</div>
+            <div class="tool-info">
+              <h3>Adobe Premiere Pro</h3>
+              <span>Primary NLE &amp; Storytelling</span>
+            </div>
+            <span class="tool-pct">95%</span>
+          </div>
+          <div class="tool-meter" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe Premiere Pro proficiency 95%">
+            <div class="tool-fill" style="--level: 95%"></div>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <div class="tool-badge badge-ae" aria-hidden="true">Ae</div>
+            <div class="tool-info">
+              <h3>Adobe After Effects</h3>
+              <span>Motion Graphics &amp; VFX</span>
+            </div>
+            <span class="tool-pct">88%</span>
+          </div>
+          <div class="tool-meter" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe After Effects proficiency 88%">
+            <div class="tool-fill" style="--level: 88%"></div>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <div class="tool-badge badge-ps" aria-hidden="true">Ps</div>
+            <div class="tool-info">
+              <h3>Adobe Photoshop</h3>
+              <span>Thumbnails &amp; Asset Prep</span>
+            </div>
+            <span class="tool-pct">85%</span>
+          </div>
+          <div class="tool-meter" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe Photoshop proficiency 85%">
+            <div class="tool-fill" style="--level: 85%"></div>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <div class="tool-badge badge-au" aria-hidden="true">Au</div>
+            <div class="tool-info">
+              <h3>Adobe Audition</h3>
+              <span>Audio Cleanup &amp; Mixing</span>
+            </div>
+            <span class="tool-pct">84%</span>
+          </div>
+          <div class="tool-meter" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe Audition proficiency 84%">
+            <div class="tool-fill" style="--level: 84%"></div>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <div class="tool-badge badge-dv" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="24" height="24">
+                <circle cx="18" cy="11" r="6" fill="#3B82F6" />
+                <circle cx="12" cy="23" r="6" fill="#22C55E" />
+                <circle cx="24" cy="23" r="6" fill="#EF4444" />
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h3>DaVinci Resolve</h3>
+              <span>Colour Correction &amp; Grading</span>
+            </div>
+            <span class="tool-pct">90%</span>
+          </div>
+          <div class="tool-meter" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="DaVinci Resolve proficiency 90%">
+            <div class="tool-fill" style="--level: 90%"></div>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <div class="tool-badge badge-cc" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 12h14l6 6-6 6H8" />
+                <path d="M28 12H14l-6 6 6 6h14" />
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h3>CapCut</h3>
+              <span>Fast-Turnaround Social Reels</span>
+            </div>
+            <span class="tool-pct">94%</span>
+          </div>
+          <div class="tool-meter" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="CapCut proficiency 94%">
+            <div class="tool-fill" style="--level: 94%"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05. MY PROJECTS -->
+    <section class="section container reveal" id="projects">
+      <div class="section-head">
+        <span class="section-index">05 // MY PROJECTS</span>
+        <h2 class="section-title">Selected Edits &amp; Visual Stories</h2>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button type="button" class="filter-btn" data-filter="Cinematic Edits" role="tab" aria-selected="false">Cinematic Edits</button>
+        <button type="button" class="filter-btn" data-filter="Commercial Advertisements" role="tab" aria-selected="false">Commercial Advertisements</button>
+        <button type="button" class="filter-btn" data-filter="Social Media Reels" role="tab" aria-selected="false">Social Media Reels</button>
+        <button type="button" class="filter-btn" data-filter="Brand Promotions" role="tab" aria-selected="false">Brand Promotions</button>
+        <button type="button" class="filter-btn" data-filter="Motion Graphics" role="tab" aria-selected="false">Motion Graphics</button>
+        <button type="button" class="filter-btn" data-filter="Wedding Films" role="tab" aria-selected="false">Wedding Films</button>
+        <button type="button" class="filter-btn" data-filter="YouTube Content" role="tab" aria-selected="false">YouTube Content</button>
+        <button type="button" class="filter-btn" data-filter="Creative Experiments" role="tab" aria-selected="false">Creative Experiments</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- 1. Cinematic Edits -->
+        <article
+          class="project-card"
+          data-category="Cinematic Edits"
+          data-title="Neon Rain — Short Film Cut"
+          data-software="Adobe Premiere Pro, DaVinci Resolve"
+          data-techniques="L-Cuts &amp; J-Cuts, Anamorphic Colour Grading, Atmospheric Sound Design"
+          data-duration="02:18"
+          data-description="A moody nocturnal narrative cut built around rhythmic urban tension, seamless match-frame transitions, and teal-cobalt film emulation."
+          data-thumb="assets/proj-cinematic.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-cinematic.jpg" alt="Neon Rain — Short Film Cut preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Cinematic Edits</span>
+              <span class="thumb-time">02:18</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Neon Rain &mdash; Short Film Cut</h3>
+            <p class="project-desc">
+              A moody nocturnal narrative cut built around rhythmic urban tension, seamless
+              match-frame transitions, and teal-cobalt film emulation.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> Adobe Premiere Pro, DaVinci Resolve</div>
+              <div><strong>Editing Techniques:</strong> L-Cuts &amp; J-Cuts, Colour Grading, Sound Design</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 2. Commercial Advertisements -->
+        <article
+          class="project-card"
+          data-category="Commercial Advertisements"
+          data-title="Obsidian Chrono — Luxury Spot"
+          data-software="Adobe Premiere Pro, After Effects, Audition"
+          data-techniques="Speed Ramping, Keyframe Lighting Sync, Precision SFX Layering"
+          data-duration="00:45"
+          data-description="High-impact 45-second commercial spot highlighting mechanical craftsmanship with sharp beat-synced speed ramps and tactile foley."
+          data-thumb="assets/proj-commercial.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-commercial.jpg" alt="Obsidian Chrono — Luxury Spot preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Commercial Advertisements</span>
+              <span class="thumb-time">00:45</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Obsidian Chrono &mdash; Luxury Spot</h3>
+            <p class="project-desc">
+              High-impact 45-second commercial spot highlighting mechanical craftsmanship with sharp
+              beat-synced speed ramps and tactile foley.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> Premiere Pro, After Effects, Audition</div>
+              <div><strong>Editing Techniques:</strong> Speed Ramping, Keyframe Sync, Sound Effects</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 3. Social Media Reels -->
+        <article
+          class="project-card"
+          data-category="Social Media Reels"
+          data-title="Pulse Motion — Kinetic Reel"
+          data-software="CapCut, Adobe After Effects"
+          data-techniques="Whip-Pan Transitions, Beat Synchronization, Dynamic Masking"
+          data-duration="00:32"
+          data-description="Scroll-stopping vertical rhythm edit engineered for retention with velocity curves, masked object transitions, and punchy riser cues."
+          data-thumb="assets/proj-reels.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-reels.jpg" alt="Pulse Motion — Kinetic Reel preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Social Media Reels</span>
+              <span class="thumb-time">00:32</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Pulse Motion &mdash; Kinetic Reel</h3>
+            <p class="project-desc">
+              Scroll-stopping vertical rhythm edit engineered for retention with velocity curves,
+              masked object transitions, and punchy riser cues.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> CapCut, Adobe After Effects</div>
+              <div><strong>Editing Techniques:</strong> Smooth Transitions, Speed Ramping, Masking</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 4. Brand Promotions -->
+        <article
+          class="project-card"
+          data-category="Brand Promotions"
+          data-title="Apex Form — Brand Campaign Film"
+          data-software="Adobe Premiere Pro, DaVinci Resolve, Photoshop"
+          data-techniques="Sequence Storytelling, Cinematic Colour Looks, Voiceover &amp; BGM Mix"
+          data-duration="01:30"
+          data-description="Minimalist architectural brand film pairing clean kinetic titles with dramatic studio pacing and cohesive corporate colour grading."
+          data-thumb="assets/proj-brand.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-brand.jpg" alt="Apex Form — Brand Campaign Film preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Brand Promotions</span>
+              <span class="thumb-time">01:30</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Apex Form &mdash; Brand Campaign Film</h3>
+            <p class="project-desc">
+              Minimalist architectural brand film pairing clean kinetic titles with dramatic studio
+              pacing and cohesive corporate colour grading.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> Premiere Pro, DaVinci Resolve, Photoshop</div>
+              <div><strong>Editing Techniques:</strong> Storytelling, Colour Grading, BGM Sync</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 5. Motion Graphics -->
+        <article
+          class="project-card"
+          data-category="Motion Graphics"
+          data-title="Spectrum Flux — Title &amp; VFX Package"
+          data-software="Adobe After Effects, Photoshop"
+          data-techniques="Keyframe Animation, Volumetric Light VFX, Compositing &amp; Masking"
+          data-duration="00:58"
+          data-description="Bespoke broadcast intro and animated visual identity built with eased keyframe choreography, light trails, and clean glass compositing."
+          data-thumb="assets/proj-motion.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-motion.jpg" alt="Spectrum Flux — Title &amp; VFX Package preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Motion Graphics</span>
+              <span class="thumb-time">00:58</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Spectrum Flux &mdash; Title &amp; VFX Package</h3>
+            <p class="project-desc">
+              Bespoke broadcast intro and animated visual identity built with eased keyframe
+              choreography, light trails, and clean glass compositing.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> Adobe After Effects, Adobe Photoshop</div>
+              <div><strong>Editing Techniques:</strong> Motion Graphics, Keyframe Animation, VFX</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 6. Wedding Films -->
+        <article
+          class="project-card"
+          data-category="Wedding Films"
+          data-title="Golden Horizon — Wedding Highlight"
+          data-software="Adobe Premiere Pro, DaVinci Resolve, Audition"
+          data-techniques="Slow Motion Effects, Emotional Pacing, Warm Film Colour Grading"
+          data-duration="04:10"
+          data-description="Heartfelt destination highlight film weaving ambient vows, natural slow-motion moments, and golden-hour colour harmony."
+          data-thumb="assets/proj-wedding.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-wedding.jpg" alt="Golden Horizon — Wedding Highlight preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Wedding Films</span>
+              <span class="thumb-time">04:10</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Golden Horizon &mdash; Wedding Highlight</h3>
+            <p class="project-desc">
+              Heartfelt destination highlight film weaving ambient vows, natural slow-motion
+              moments, and golden-hour colour harmony.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> Premiere Pro, DaVinci Resolve, Audition</div>
+              <div><strong>Editing Techniques:</strong> Slow Motion, Audio Sync, Colour Looks</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 7. YouTube Content -->
+        <article
+          class="project-card"
+          data-category="YouTube Content"
+          data-title="Inside the Frame — Creator Documentary"
+          data-software="Adobe Premiere Pro, After Effects, Audition"
+          data-techniques="Story Arc Assembly, Motion Callouts, Dialogue Mastering"
+          data-duration="11:24"
+          data-description="Long-form YouTube documentary edit focused on crisp A-roll/B-roll pacing, animated lower thirds, and clean studio voice mixing."
+          data-thumb="assets/proj-youtube.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-youtube.jpg" alt="Inside the Frame — Creator Documentary preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">YouTube Content</span>
+              <span class="thumb-time">11:24</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Inside the Frame &mdash; Creator Doc</h3>
+            <p class="project-desc">
+              Long-form YouTube documentary edit focused on crisp A-roll/B-roll pacing, animated
+              lower thirds, and clean studio voice mixing.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> Premiere Pro, After Effects, Audition</div>
+              <div><strong>Editing Techniques:</strong> Sequence Editing, Motion Graphics, Audio Mix</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 8. Creative Experiments -->
+        <article
+          class="project-card"
+          data-category="Creative Experiments"
+          data-title="Prism Shift — Visual Study"
+          data-software="DaVinci Resolve, Adobe After Effects"
+          data-techniques="Green Screen Compositing, Experimental VFX, Custom LUTs"
+          data-duration="01:12"
+          data-description="Avant-garde visual study testing split-prism refraction, green screen keying, and bold chromatic colour grading experiments."
+          data-thumb="assets/proj-experimental.jpg"
+        >
+          <div class="project-thumb">
+            <img src="assets/proj-experimental.jpg" alt="Prism Shift — Visual Study preview" loading="lazy" />
+            <div class="thumb-overlay">
+              <span class="thumb-cat">Creative Experiments</span>
+              <span class="thumb-time">01:12</span>
+            </div>
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+          </div>
+          <div class="project-body">
+            <h3>Prism Shift &mdash; Visual Study</h3>
+            <p class="project-desc">
+              Avant-garde visual study testing split-prism refraction, green screen keying, and
+              bold chromatic colour grading experiments.
+            </p>
+            <div class="project-meta">
+              <div><strong>Editing Software:</strong> DaVinci Resolve, Adobe After Effects</div>
+              <div><strong>Editing Techniques:</strong> Green Screen Editing, VFX, Colour Grading</div>
+            </div>
+            <button type="button" class="btn-watch">Watch Project &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06. MY LEARNING JOURNEY -->
+    <section class="section container reveal" id="journey">
+      <div class="section-head">
+        <span class="section-index">06 // MY LEARNING JOURNEY</span>
+        <h2 class="section-title">Evolution as a Visual Storyteller</h2>
+      </div>
+
+      <ol class="journey-timeline">
+        <li class="journey-step">
+          <span class="journey-marker">01</span>
+          <div class="journey-card">
+            <h3>Started learning video editing.</h3>
+            <p>Discovered the craft of visual storytelling and began exploring non-linear editing workflows.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">02</span>
+          <div class="journey-card">
+            <h3>Understood editing fundamentals.</h3>
+            <p>Built solid habits around timeline organization, clean cutting, trimming, and sequence assembly.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">03</span>
+          <div class="journey-card">
+            <h3>Practised storytelling and transitions.</h3>
+            <p>Focused on pacing, narrative continuity, audio-visual rhythm, and seamless transition design.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">04</span>
+          <div class="journey-card">
+            <h3>Learned colour correction and grading.</h3>
+            <p>Mastered exposure balancing, skin tones, and cinematic colour looks in DaVinci Resolve and Premiere.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">05</span>
+          <div class="journey-card">
+            <h3>Explored motion graphics and visual effects.</h3>
+            <p>Expanded into keyframe animation, masking, green screen keying, and compositing in After Effects.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">06</span>
+          <div class="journey-card">
+            <h3>Developed advanced editing techniques.</h3>
+            <p>Combined speed ramping, slow-motion flow, and immersive sound design for high-retention edits.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">07</span>
+          <div class="journey-card">
+            <h3>Started creating professional-level projects.</h3>
+            <p>Delivered polished commercial spots, reels, brand films, and cinematic edits across formats.</p>
+          </div>
+        </li>
+        <li class="journey-step">
+          <span class="journey-marker">08</span>
+          <div class="journey-card">
+            <h3>Continuously learning new creative technologies.</h3>
+            <p>Refining visual craft daily and adopting modern post-production tools and creative techniques.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 07. MY CREATIVE PROCESS -->
+    <section class="section container reveal" id="process">
+      <div class="section-head">
+        <span class="section-index">07 // MY CREATIVE PROCESS</span>
+        <h2 class="section-title">From Raw Footage to Final Master</h2>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <span class="process-num">01</span>
+          <h3>Understanding the Concept</h3>
+          <p>Aligning on the message, target audience, mood, and creative direction before touching the timeline.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">02</span>
+          <h3>Planning the Story</h3>
+          <p>Mapping out pacing, emotional beats, music cues, and narrative structure for maximum clarity.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">03</span>
+          <h3>Collecting and Organizing Footage</h3>
+          <p>Sorting raw clips, audio stems, graphics, and selects into clean studio bins for fast editing.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">04</span>
+          <h3>Rough Cut Editing</h3>
+          <p>Assembling the core storyline and rhythm to lock down narrative flow and timing.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">05</span>
+          <h3>Fine Editing</h3>
+          <p>Refining frame-accurate cuts, smooth transitions, speed ramps, and motion graphics layers.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">06</span>
+          <h3>Colour Correction &amp; Grading</h3>
+          <p>Matching shots consistently and sculpting a cohesive, cinematic colour look across every scene.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">07</span>
+          <h3>Sound Design &amp; Mixing</h3>
+          <p>Balancing dialogue, synchronizing music beats, and layering atmospheric sound effects.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">08</span>
+          <h3>Final Export &amp; Delivery</h3>
+          <p>Quality-checking every frame and rendering crisp masters optimized for cinema, web, and social.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 08. MY STRENGTHS -->
+    <section class="section container reveal" id="strengths">
+      <div class="section-head">
+        <span class="section-index">08 // MY STRENGTHS</span>
+        <h2 class="section-title">What I Bring to Every Timeline</h2>
+      </div>
+
+      <div class="strengths-grid">
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Creative Thinking</h3>
+          <p>Fresh visual angles and original edit concepts that turn ordinary footage into memorable stories.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Visual Storytelling</h3>
+          <p>Building emotional momentum through deliberate framing, pacing, and narrative continuity.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Attention to Detail</h3>
+          <p>Frame-accurate cuts, clean audio transitions, and polished colour consistency across every shot.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Time Management</h3>
+          <p>Structured bin organization and disciplined workflows to deliver quality edits on schedule.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Problem Solving</h3>
+          <p>Finding creative visual fixes for challenging lighting, pacing gaps, or imperfect raw audio.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Creative Experimentation</h3>
+          <p>Testing bold transitions, custom LUTs, and kinetic motion styles to keep edits fresh.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Adaptability</h3>
+          <p>Switching seamlessly between cinematic narratives, corporate promos, and fast social reels.</p>
+        </article>
+        <article class="strength-card">
+          <span class="strength-dot" aria-hidden="true"></span>
+          <h3>Continuous Learning</h3>
+          <p>Constantly studying cinema craft, new plugins, and modern post-production techniques.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 09. CONTACT ME -->
+    <section class="section container reveal" id="contact">
+      <div class="contact-panel">
+        <div class="contact-left">
+          <span class="section-index">09 // CONTACT ME</span>
+          <h2 class="contact-headline">
+            Have a Project in Mind? <span class="text-gradient">Let's Create Something Amazing.</span>
           </h2>
+          <p class="contact-description">
+            I am always excited to collaborate on creative projects, explore new ideas, and bring
+            stories to life through video editing.
+          </p>
 
-          <svg class="flower flower-purple cta-flower-br" viewBox="0 0 100 100" aria-hidden="true">
-            <use href="#flower-petal-shape" />
-          </svg>
+          <div class="contact-methods">
+            <button type="button" class="contact-card" data-copy="pa0282401@gmail.com">
+              <span class="contact-kicker">Email</span>
+              <span class="contact-val">pa0282401@gmail.com</span>
+              <span class="contact-hint">Click to copy</span>
+            </button>
+
+            <button type="button" class="contact-card" data-copy="+971 554262307">
+              <span class="contact-kicker">Phone Number</span>
+              <span class="contact-val">+971 554262307</span>
+              <span class="contact-hint">Click to copy</span>
+            </button>
+          </div>
+
+          <div class="social-row" aria-label="Social media profiles">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+            <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="social-pill">Behance</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-pill">YouTube</a>
+          </div>
         </div>
 
-        <p class="cta-subtext">
-          Available in Town Center, Al Ain, UAE for Electrician, MEP Technician, and AutoCAD / Revit
-          MEP Designer opportunities.
-        </p>
-
-        <footer class="dark-footer-grid">
-          <div class="footer-col-left">
-            <span class="footer-label">GET IN TOUCH</span>
-            <p class="footer-note">
-              Send a quick project or hiring inquiry directly to my inbox, or copy my contact
-              details below.
-            </p>
-
-            <form class="inquiry-form" id="inquiry-form">
-              <label for="inquiry-input" class="sr-only">Your email or short message</label>
-              <input
-                type="text"
-                id="inquiry-input"
-                name="inquiry"
-                placeholder="Your email or project note..."
-                required
-              />
-              <button type="submit">Send Inquiry</button>
-            </form>
-
-            <div class="contact-chips">
-              <button
-                type="button"
-                class="contact-chip"
-                data-copy="pa0282401@gmail.com"
-                title="Copy email address"
-              >
-                <span>pa0282401@gmail.com</span>
-                <span class="chip-action">Copy</span>
-              </button>
-              <button
-                type="button"
-                class="contact-chip"
-                data-copy="+971 554262307"
-                title="Copy phone number"
-              >
-                <span>+971 554262307</span>
-                <span class="chip-action">Copy</span>
-              </button>
-              <span class="contact-chip contact-chip-static">Town Center, Al Ain, UAE</span>
-            </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="client-name">Your Name</label>
+            <input type="text" id="client-name" name="name" placeholder="Enter your name" required />
           </div>
-
-          <div class="footer-col-right">
-            <div class="footer-meta-block">
-              <span class="footer-label">LANGUAGES</span>
-              <ul class="footer-list">
-                <li>Malayalam</li>
-                <li>English</li>
-                <li>Hindi</li>
-              </ul>
-            </div>
-
-            <div class="footer-meta-block">
-              <span class="footer-label">DIRECT LINKS</span>
-              <ul class="footer-list">
-                <li><a href="mailto:pa0282401@gmail.com">Email Me</a></li>
-                <li><a href="tel:+971554262307">Call UAE</a></li>
-                <li><a href="#top">Back to Top</a></li>
-              </ul>
-            </div>
-
-            <svg class="flower flower-yellow footer-flower-yellow" viewBox="0 0 100 100" aria-hidden="true">
-              <use href="#flower-petal-shape" />
-            </svg>
+          <div class="form-group">
+            <label for="client-email">Email Address</label>
+            <input type="email" id="client-email" name="email" placeholder="you@example.com" required />
           </div>
-        </footer>
+          <div class="form-group">
+            <label for="project-type">Project Type</label>
+            <select id="project-type" name="projectType">
+              <option value="Cinematic Edit">Cinematic Edit</option>
+              <option value="Commercial / Brand Promo">Commercial / Brand Promo</option>
+              <option value="Social Media Reels">Social Media Reels</option>
+              <option value="YouTube Content">YouTube Content</option>
+              <option value="Motion Graphics / VFX">Motion Graphics / VFX</option>
+              <option value="Wedding Film">Wedding Film</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="project-brief">Project Details</label>
+            <textarea id="project-brief" name="brief" rows="3" placeholder="Tell me about your footage, style, and timeline..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">LET'S WORK TOGETHER</button>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- 8. GIANT GREEN BRAND WORDMARK STRIP -->
-  <section class="wordmark-footer" aria-label="Pranav Prasad wordmark">
-    <div class="wordmark-stage">
-      <div class="giant-wordmark" aria-hidden="true">PRANAV PRASAD</div>
-      <svg class="flower flower-blue wordmark-flower-bl" viewBox="0 0 100 100" aria-hidden="true">
-        <use href="#flower-petal-shape" />
-      </svg>
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-quote">
+        &ldquo;Every Frame Tells a Story. Every Edit Creates an Experience.&rdquo;
+      </p>
+      <div class="footer-bottom">
+        <span class="footer-brand">PRANAV PP</span>
+        <span class="footer-copy">&copy; 2026 PRANAV PP. All Rights Reserved.</span>
+      </div>
     </div>
+  </footer>
 
-    <div class="container legal-bar">
-      <span>&copy; 2026 Pranav Prasad. Electrician &amp; MEP Designer.</span>
-      <span>Town Center, Al Ain, UAE</span>
+  <!-- Interactive Video Preview Lightbox Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project preview">&times;</button>
+
+      <div class="modal-preview">
+        <img id="modal-thumb" src="" alt="" />
+        <div class="modal-preview-hud">
+          <span class="modal-cat-badge" id="modal-category"></span>
+          <span class="modal-time-badge" id="modal-duration"></span>
+        </div>
+        <div class="modal-play-banner">
+          <span class="modal-play-icon">&#9654;</span>
+          <span>Cinematic Preview Frame &bull; Ready for Video Reel Link</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <div class="modal-meta-grid">
+          <div class="modal-meta-box">
+            <span class="meta-label">Editing Software</span>
+            <span id="modal-software"></span>
+          </div>
+          <div class="modal-meta-box">
+            <span class="meta-label">Editing Techniques</span>
+            <span id="modal-techniques"></span>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-primary" id="modal-inquire">Request Similar Edit</a>
+          <button type="button" class="btn btn-ghost" id="modal-close-btn">Close Preview</button>
+        </div>
+      </div>
     </div>
-  </section>
+  </div>
 
-  <!-- Toast notification for copy / inquiry feedback -->
+  <!-- Toast feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
